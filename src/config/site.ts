@@ -345,8 +345,8 @@ export const staticProjects: StaticProject[] = [
       { src: './assets/images/mtb-frame-side.png', alt: 'Side orthographic view of mountain bike frame', caption: 'Side view illustrating tube lengths, angles, and overall geometry.' },
       { src: './assets/images/mtb-frame-joint-detail.png', alt: 'Detail of tube intersection on mountain bike frame', caption: 'Detail of a tube intersection showing alignment and joint definition.' },
     ],
-  },,
-{
+  },
+  {
     id: 'ayotd-platform',
     title: 'AYOTD — Food Ordering & Operations Platform',
     description: 'A full-stack food commerce and campus operations platform for A Year or Two Delicacies, bringing customer ordering, kitchen workflows, rider dispatch, WhatsApp order intake, and payment reconciliation into one system.',
