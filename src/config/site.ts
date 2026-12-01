@@ -345,5 +345,27 @@ export const staticProjects: StaticProject[] = [
       { src: './assets/images/mtb-frame-side.png', alt: 'Side orthographic view of mountain bike frame', caption: 'Side view illustrating tube lengths, angles, and overall geometry.' },
       { src: './assets/images/mtb-frame-joint-detail.png', alt: 'Detail of tube intersection on mountain bike frame', caption: 'Detail of a tube intersection showing alignment and joint definition.' },
     ],
+  },,
+{
+    id: 'ayotd-platform',
+    title: 'AYOTD — Food Ordering & Operations Platform',
+    description: 'A full-stack food commerce and campus operations platform for A Year or Two Delicacies, bringing customer ordering, kitchen workflows, rider dispatch, WhatsApp order intake, and payment reconciliation into one system.',
+    category: 'software',
+    stage: 'implementation',
+    githubUrl: 'https://github.com/Agustasvj/AYOTD',
+    technologies: ['Next.js 15', 'React 19', 'TypeScript', 'Supabase PostgreSQL', 'Safaricom Daraja API', 'Meta WhatsApp Cloud API', 'Zod', 'Tailwind CSS'],
+    objective: 'Unify online and staff-captured food orders into a single operational workflow, from customer checkout and payment through kitchen preparation, campus delivery, and financial reconciliation.',
+    features: [
+      'Customer storefront with searchable menu, category filters, availability indicators, food detail views, and a live shopping basket.',
+      'Guest checkout with campus delivery or counter pickup and server-side price verification.',
+      'Safaricom Daraja M-Pesa STK Push integration with asynchronous payment callbacks and transaction records.',
+      'Live order tracking across pending, accepted, preparing, ready, dispatched, and completed states.',
+      'Role-based staff dashboard with order queue, manual order entry, kitchen display system, and delivery dispatch board.',
+      'Mobile rider portal for assigned deliveries, customer contact, and doorstep payment collection workflows.',
+      'Meta WhatsApp Cloud API webhook intake with message review and staff-assisted conversion into orders.',
+      'Customer directory, menu and pricing management, sales analytics, and M-Pesa/cash reconciliation.',
+      'Supabase PostgreSQL data model with role-aware Row Level Security policies and audit history.'
+    ],
+    status: 'Platform implementation — deployment and live production operation not independently verified.'
   },
 ];
