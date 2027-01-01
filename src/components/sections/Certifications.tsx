@@ -110,7 +110,7 @@ export default function Certifications() {
 
             <div className="cert-modal__footer">
               <div className="cert-modal__info mono">
-                Issued Year: {selectedCert.date} • Verified by {selectedCert.issuer}
+                Issued: {selectedCert.date} • {selectedCert.issuer}{selectedCert.credentialId ? ` • Credential ID: ${selectedCert.credentialId}` : ''}
               </div>
               {selectedCert.certificate && (
                 <a
