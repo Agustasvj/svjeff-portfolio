@@ -3,7 +3,7 @@
    ============================================================ */
 
 import { motion } from 'framer-motion';
-import { siteConfig } from '../../config/site';
+import { siteConfig, certificationsData } from '../../config/site';
 import './Hero.css';
 
 interface HeroProps {
@@ -86,7 +86,7 @@ export default function Hero({ onNavigate }: HeroProps) {
             </div>
             <div className="hero__metric-divider" />
             <div className="hero__metric">
-              <span className="hero__metric-value">4</span>
+              <span className="hero__metric-value">{certificationsData.length}</span>
               <span className="hero__metric-label">Certifications</span>
             </div>
             <div className="hero__metric-divider" />
